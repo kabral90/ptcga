@@ -1,6 +1,14 @@
-# Patch notes — da R66 até a R169
+# Patch notes — da R66 até a R170
 
-Todas as mudanças registradas desde a **R66 (v1.0.111-snapshot.66)** até a **R169 (v1.0.214-snapshot.169)**. Da mais nova para a mais antiga. Cada versão inclui tudo o que veio antes.
+Todas as mudanças registradas desde a **R66 (v1.0.111-snapshot.66)** até a **R170 (v1.0.215-snapshot.170)**. Da mais nova para a mais antiga. Cada versão inclui tudo o que veio antes.
+
+## R170 — 1.0.215-snapshot.170
+- Menu do avatar abre inteiro; janela de Resgatar código corrigida.
+- Ícones das feiras abrem direto em Ilha,Celadon,Goldenrod.
+- Feira fecha e limpa seu contexto ao navegar ou trocar região.
+- Trocas do mapa abrem a oferta com as cartas,sem teaser.
+- BAT compatível com Windows PowerShell5.1,incluindo release ainda inexistente.
+- Inclui todas as alterações e visuais da R169.
 
 ## R169 — 1.0.214-snapshot.169
 - Álbum usa espaço disponível, sem rolagem vertical; páginas e personalizado preservados.

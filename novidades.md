@@ -1,6 +1,6 @@
-Álbum sem rolagem vertical e ajuste para telas verticais.
-Abas da Gazeta mais legíveis e avatar completo.
-Seis cores para a barra superior em Ajustes.
-Encontros, Mestres e líderes em novos popups.
-Artes maiores e textos sem cortes nos popups.
-Atalho Trocas removido do Início; demais acessos preservados.
+Menu do avatar corrigido e completo.
+Feiras abrem direto nos três mapas.
+Feira fecha ao sair para outras telas.
+Trocas do mapa mostram a oferta sem popup intermediário.
+Janela de Resgatar código com posição corrigida.
+Inclui todos os ajustes visuais e correções da R169.
