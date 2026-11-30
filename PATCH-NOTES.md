@@ -1,11 +1,62 @@
-# Patch notes — da R66 até a R159
+# Patch notes — da R66 até a R169
 
-Todas as mudanças desde a **R66 (v1.0.111-snapshot.66)**, a última versão publicada aqui, até a **R143 (v1.0.188-snapshot.143)**. Da mais nova para a mais antiga. Cada versão inclui tudo o que veio antes.
+Todas as mudanças registradas desde a **R66 (v1.0.111-snapshot.66)** até a **R169 (v1.0.214-snapshot.169)**. Da mais nova para a mais antiga. Cada versão inclui tudo o que veio antes.
+
+## R169 — 1.0.214-snapshot.169
+- Álbum usa espaço disponível, sem rolagem vertical; páginas e personalizado preservados.
+- Abas da Gazeta com texto legível e avatar inteiro no cabeçalho.
+- Seis cores da barra superior, salvas no dispositivo.
+- Popups de encontros/Mestres/líderes com arte ampla e texto sem truncamento.
+- Foco/fechar/Escape e ações dos três mapas preservados.
+- Atalho Trocas retirado do Início; Union Room e acessos existentes preservados.
+- Inclui tudo da R168; assinatura e atualização compatíveis.
+
+## R168 — 1.0.213-snapshot.168
+- Visual Aventura sutil: cabeçalho TCG, verde-petróleo, creme e coral.
+- Início reorganizado, Hoje compacto e atalhos preservados.
+- Coleção, Decks, Gazeta, Eventos e Trocas com acabamento comum.
+- Álbum adaptado à altura da tela e botão Editar por deck.
+- Inclui R163–R167: álbum ordenável/personalizado, restauração segura, placar e simulador.
+- Inclui correções posteriores de Copas, puzzles, Today e avisos de resultado.
+- Assinatura de atualização preservada; regras e saves existentes mantidos.
+
+## R162 — 1.0.207-snapshot.162
+- Álbum como fichário: folhas arrastáveis, virada sobre a página seguinte e posição lembrada.
+- Presente diário centralizado e adaptado a telas pequenas.
+- Selos em vitrine por região/local, com objetivos e tapetes existentes preservados.
+- Biblioteca/editor de decks compactados, Salvar explícito e controles ajustados.
+- Ajustes, Perfil, Ajuda, Backups, Recibos e Histórico com visual consistente.
+- Diário organizado em capítulos e textos resolvidos pelo catálogo ativo, sem IDs internos.
+- Inclui a consolidação completa da R161, dependências QR e seletor inline de deck.
+
+## R161 — 1.0.206-snapshot.161
+- **[Gemini] Consolidação 28/11:** novidades locais reunidas com o seletor inline da main, dependências QR restauradas; Eventos em três cartões e sino de avisos preservados. Código e documentação sincronizados, sem novo APK.
+- **Seleção de deck na campanha.** Na preparação de duelos nos Clubes, na Invasão Rocket, nas Rotas de Kanto e no Grande Salão, **Trocar** abre uma lista rolável abaixo do cartão na mesma janela. A seleção atualiza o cartão e define o deck usado por **Iniciar**.
+- **Secret Rare (★S):** Dark Raichu, Rocket's Tyranitar (VS) e os 10 Shining do Neo ganham categoria própria na coleção (filtro e ícone ★S, "rara secreta"). Nos pacotes saem com 1/5 da chance de uma holo; nas máquinas Gachapon todas entram na faixa Secret (0,5% por puxada, dividido entre as secretas da máquina).
+- **Gazetas (`gazeta-daily-r161.js`, `emporium-Es8GsUDb.js`, `index-D85to97h.js`):** a loja de avulsas vende só 11 cartas por Gazeta, sorteadas às 00h e 12h (Fortaleza) com a distribuição de um booster. Sam: 11 das coleções dele; Gideon: 7 Gym + 4 de outras; Tanaka: 7 Neo + 4 de outras. VS não é vendida avulsa. Energias básicas sempre à venda. A compra é travada na reserva (promoção de Mestre fica de fora).
+- **Aviso de carta desejada:** um aviso a cada sorteio quando cartas da lista de desejos entram na reserva; a loja marca essas cartas com ♥ e mostra uma linha de resumo.
+- **Economia (`market-base.js`, `neo-values-r127.js`):** preço das 11 secretas vendidas dobrado (Dark Raichu 2.780; Shining de 1.940 a 4.900); tabela de preços sobe para `prestige-v1-r161`.
+- **Mais crédito (`battle-prizes-r127.js`, `index-D85to97h.js`):** revanches voltam a pagar créditos além do booster — campanha: duelo 80, elite 140, chefe/final 240 (Mark e Liga seguem sem créditos); revanche de Mestre de clube 240 (antes 0), comandantes Rocket 140, Ronald 80; só vencendo, sem concessão. Eventos e torneio ×3: relâmpago 300, vitória da semana 150 (até 5), carta da semana 300, Gazeta Open 150/300 por rodada e 600 de campeão. O presente de estreia segue em 50.
+- **Velocidades (`index-D85to97h.js`, `match-tfSzEL_l.js`, `system-DjmEcSme.js`):** Normal e Rápida saem; ficam Turbo (0,65×, padrão), Super (0,5×) e Ultra (0,35×), no seletor da partida e em Ajustes › Mesa e animações. Quem tinha Normal, Rápida ou Instantânea salva passa para Turbo.
+- **Presente diário em sequência:** substitui o sorteio (que em 60% dos dias não dava nada). Dia 1 a 7: 100, 150, 100 + carta, 200, 150 + booster, 300, 300 + booster + ficha do Gacha; recomeça depois do 7º e volta ao dia 1 se faltar um dia.
+- **Temporada do Gazeta Open:** pontos por domingo (campeão 10, vice 6, semi 3, quartas 1); no mês seguinte paga Bronze (5+ pts: 500 + 1 booster), Prata (15+: 1.000 + 2) ou Ouro (25+: 2.000 + 3 + ficha). Tema do mês na inscrição: nov Livre, dez Só Kanto, jan Só Johto, fev Um tipo só, e repete.
+- **Desafios de coleção (`collection-challenges-r161.js`):** 24 desafios: 8 da Ilha, 8 de Kanto e 8 de Johto; cada um pede deck das coleções indicadas (alguns aceitam duas; energias básicas liberadas); 1ª vitória: 400 créditos + 1 holo da coleção (de preferência uma que falta). Em Eventos › Especiais.
+- **Álbum (`collection-ql6t224N.js`):** botão Álbum na Coleção; 9 cartas por página na ordem do set, faltantes em silhueta.
+- **Rival Mint (`rival-r161.js`):** 5 duelos com deck de Fogo crescente, liberados depois de Misty, Brock, Giovanni, Morty e Clair (e do encontro anterior). Prêmios de 300 a 800 créditos + boosters. Aviso na Gazeta e entrada em Eventos › Especiais › Rival.
+- **Puzzles (`puzzles-r161.js`):** 6 puzzles novos de "vença neste turno" (Fraqueza, Gust of Wind, Switch, Rain Dance, Energy Trans, PlusPower), todos verificados pelo motor de regras e narrados pelo Professor Mason; 200 créditos na 1ª solução, cada um libera o próximo. Em Eventos › Especiais.
+- **Desempenho:** os avisos de fundo novos (Gazeta, carta desejada, rival, marcos) não rodam durante a partida e só recalculam quando algo muda.
+- **Atualizador (`app-update.js`):** versão interna R161.
+- **Marcos de coleção (`collection-milestones-r161.js`):** 25% (100 créditos), 50% (250 + 1 booster), 75% (400) e 100% (1.000 + 2 boosters) das cartas diferentes de cada coleção liberada que tem booster, pagos uma vez, com aviso do Sam. A tela de Coleção mostra o próximo marco ao lado de n/total.
+
+## R160 — 1.0.205-snapshot.160
+- **Coleção (VS):** o grupo VS é ordenado pelo número da carta no set; as Energias (143 a 151) ficam depois da última carta, e não no início. O grupo VS também passa a ficar depois da Neo 4 na lista de coleções.
+- **Invasão Rocket na ilha (`club-progression-r91.js`, `club-ui-r91.js`, `index-D85to97h.js`):** com 7 Mestres dos Clubes vencidos, o Rocket aparece e o Mestre que falta fica indisponível ("O Mestre só volta a aceitar desafios depois que você deter a Invasão Rocket"), com fala própria do Sam. Ao vencer o Chefe Rocket o último Mestre é liberado. O bloqueio não é gravado no save, então a regra antiga do clube (cópias, trocas) volta intacta depois.
+- **Sam:** o aviso do roubo das cartas passa de 6 para 7 clubes vencidos, o texto diz "suas vitórias" (não mais "oito") e avisa que o último Mestre espera o fim da Invasão. O aviso do Fossil e dos decks de reforço continua aos 6 clubes. A mensagem da coleção Team Rocket ao vencer o chefe não mudou.
+- **Atualizador (`app-update.js`):** versão interna R160.
 
 ## R159 — 1.0.204-snapshot.159
 - **Coleção (`collection-ql6t224N.js`, `sets-BpIFeo0Q.js`, `neo-sets/`):** logos e símbolos dos sets Neo 1 a 4 (Genesis, Discovery, Revelation, Destiny) voltam a aparecer nas coleções e nos filtros. Os sets Neo ganham chip no filtro quando o jogador tem cartas deles.
 - **Coleção:** as Energias do VS (143 a 151) compartilham a definição com as Energias comuns e nunca apareciam; agora ganham linha própria no grupo VS quando obtidas, e o filtro VS aparece.
-- **Coleção (VS):** o grupo VS é ordenado pelo número da carta no set; as Energias (143 a 151) ficam depois da última carta, e não no início. O grupo VS também passa a ficar depois da Neo 4 na lista de coleções.
 - **Atualizador (`app-update.js`):** versão interna R159.
 
 ## R158 — 1.0.203-snapshot.158

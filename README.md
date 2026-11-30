@@ -1,8 +1,10 @@
-# Pokémon TCG Clássico — R159
+# Pokémon TCG Clássico — R169
 
-- Versão `1.0.204-snapshot.159` e código Android `10192`.
-- Pacote `com.juan.pokemontcg.roadmap`.
-- APK `pokemon-tcg-snapshot-r159.apk` (363213720 bytes).
-- SHA-256: `747c2a04118ee39cca9ccc8ebbb8233895a0baaa4e2bf22e9bd44c1b671a827c`.
-- O checksum do APK assinado acompanha a release em `pokemon-tcg-snapshot-r159.apk.sha256`.
-- Notas completas em [PATCH-NOTES.md](PATCH-NOTES.md).
+APK: pokemon-tcg-snapshot-r169.apk
+Versão: 1.0.214-snapshot.169
+Android versionCode: 10202
+SHA256: bd962655528c7cfce56ee5e9040b2c4a58a3cb52dcbfd73baa8910ca201cf992
+
+APK gerado e conferido após autorização em 29/11/2026. Compatibilidade de atualização conferida por package ID e certificado; instalação física ainda não testada. Inclui a R168 completa e os ajustes verticais, avatar, cores e popups V2 solicitados.
+
+Este kit está pronto para publicação manual; criar o kit não publica uma release. Execute publicar-ptcga.bat para conferir o APK e publicar em kabral90/ptcga. O APK deve permanecer na pasta outputs, dois níveis acima deste kit. A versão de raiz do publicador encaminha para este kit.
