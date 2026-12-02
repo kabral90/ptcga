@@ -1,3 +1,12 @@
+# Pokémon TCG Clássico 1.0
+
+- Explore a Ilha, Kanto e Johto e desafie os líderes de cada região.
+- Monte decks, consulte suas estatísticas e compartilhe listas por QR ou código.
+- Organize suas cartas em álbuns ilustrados e encontre as coleções pela lista.
+- Visite a Gazeta para encontrar pacotes, decks temáticos, energias e eventos.
+- Abra os três tipos de booster Pokémon VS, com 30 cartas por pacote.
+- Personalize seu perfil com avatares, moedas e mesas desbloqueadas.
+
 # Patch notes — da R66 até a R170
 
 Todas as mudanças registradas desde a **R66 (v1.0.111-snapshot.66)** até a **R170 (v1.0.215-snapshot.170)**. Da mais nova para a mais antiga. Cada versão inclui tudo o que veio antes.

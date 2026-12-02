@@ -1,10 +1,12 @@
-# Pokémon TCG Clássico — R170
+# Pokémon TCG Clássico
 
-APK: pokemon-tcg-snapshot-r170.apk
-Versão: 1.0.215-snapshot.170
-Android versionCode: 10203
-SHA256: 7d748eb081e46314172af2b8dc008f130c9024d7c7e15470be83a1e6f3e20b9b
+A versão oficial 1.0 para Android está disponível na página de lançamento.
 
-APK gerado e conferido após autorização em 29/11/2026. Compatibilidade de atualização conferida por package ID e certificado; instalação física ainda não testada. Inclui a R169 completa, menu do avatar corrigido e acesso direto às feiras e ofertas do mapa.
+[Baixar o APK 1.0](https://github.com/kabral90/ptcga/releases/download/v1.0/pokemon-tcg-1.0.apk)
 
-Este kit está pronto para publicação manual; criar o kit não publica uma release. Execute publicar-ptcga.bat para conferir o APK e publicar em kabral90/ptcga. O APK deve permanecer na pasta outputs, dois níveis acima deste kit. A versão de raiz do publicador encaminha para este kit.
+Explore a Ilha, Kanto e Johto e desafie os líderes de cada região.
+Monte decks, consulte suas estatísticas e compartilhe listas por QR ou código.
+Organize suas cartas em álbuns ilustrados e encontre as coleções pela lista.
+Visite a Gazeta para encontrar pacotes, decks temáticos, energias e eventos.
+Abra os três tipos de booster Pokémon VS, com 30 cartas por pacote.
+Personalize seu perfil com avatares, moedas e mesas desbloqueadas.
