@@ -1,11 +1,11 @@
 # Pokémon TCG Clássico
 
-A versão oficial 1.0 para Android está disponível na página de lançamento.
+[Baixar a versão 1.01 para Android](https://github.com/kabral90/ptcga/releases/download/v1.01/pokemon-tcg-1.01.apk)
 
-[Baixar o APK 1.0](https://github.com/kabral90/ptcga/releases/download/v1.0/pokemon-tcg-1.0.apk)
+# Versão 1.01
 
-Explore a Ilha, Kanto e Johto e desafie os líderes de cada região.
-Monte decks, consulte suas estatísticas e compartilhe listas por QR ou código.
-Organize suas cartas em álbuns ilustrados e encontre as coleções pela lista.
-Visite a Gazeta para encontrar pacotes, decks temáticos, energias e eventos.
-Personalize seu perfil com avatares, moedas e mesas desbloqueadas.
+- Gazeta renovada com novas abas, vitrine de boosters e resumo do preço e saldo antes da compra.
+- Seletor pré-duelo mais compacto, com a caixa do deck em destaque.
+- Quantidade de cartas legível ao montar decks e logo de GB Promos sem moldura.
+- O primeiro toque no Imakuni abre a conversa, e o mapa volta sem reabrir a janela do clube.
+- Aviso de atualização do Sam exibe o número público da versão e mantém texto e botões inteiros.
