@@ -1,11 +1,11 @@
 # Pokémon TCG Clássico
 
-[Baixar a versão 1.01 para Android](https://github.com/kabral90/ptcga/releases/download/v1.01/pokemon-tcg-1.01.apk)
+[Baixar a versão 1.03 para Android](https://github.com/kabral90/ptcga/releases/download/v1.03/pokemon-tcg-1.03.apk)
 
-# Versão 1.01
+# Versão 1.03
 
-- Gazeta renovada com novas abas, vitrine de boosters e resumo do preço e saldo antes da compra.
-- Seletor pré-duelo mais compacto, com a caixa do deck em destaque.
-- Quantidade de cartas legível ao montar decks e logo de GB Promos sem moldura.
-- O primeiro toque no Imakuni abre a conversa, e o mapa volta sem reabrir a janela do clube.
-- Aviso de atualização do Sam exibe o número público da versão e mantém texto e botões inteiros.
+- Feira de Trocas: tela "Sua oferta" reformulada com filtros por tipo e coleção, ordenação, múltiplas cartas/cópias e cabeçalho fixo.
+- Abertura de boosters: 11 cenários temáticos ilustrados para todas as coleções (Base Set a Pokémon VS).
+- Gachamon: Pokébolas temáticas nas cúpulas e nas saídas por raridade, além de enquadramento inferior corrigido.
+- Mapa de Kanto: correção do softlock do Snorlax após a Erika, abertura direta sem popup duplo, sprite do Snorlax no mapa e 3 treinadores na Estrada Leste (Ponte do Silêncio).
+- Tela da rival Mint com arte em destaque e seletor de deck único.

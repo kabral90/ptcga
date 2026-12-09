@@ -1,7 +1,7 @@
-# Versão 1.01
+Novidades:
 
-- Gazeta renovada com novas abas, vitrine de boosters e resumo do preço e saldo antes da compra.
-- Seletor pré-duelo mais compacto, com a caixa do deck em destaque.
-- Quantidade de cartas legível ao montar decks e logo de GB Promos sem moldura.
-- O primeiro toque no Imakuni abre a conversa, e o mapa volta sem reabrir a janela do clube.
-- Aviso de atualização do Sam exibe o número público da versão e mantém texto e botões inteiros.
+- Feira de Trocas: tela "Sua oferta" reformulada com filtros por tipo e coleção, ordenação por valor/cópias/nome, múltiplas cartas/cópias e cabeçalho fixo.
+- Abertura de boosters: 11 cenários temáticos ilustrados (de Base Set a Pokémon VS).
+- Gachamon: Pokébolas temáticas nas cúpulas e nas cápsulas por raridade (Great/Ultra/Master Ball, Team Rocket, Apricorn Balls, Park/Moon Ball) e margem inferior corrigida.
+- Mapa de Kanto e Snorlax: correção do softlock após a troca, abertura direta sem popup duplicado, sprite do Snorlax que some após acordar e 3 novos treinadores fixos na Estrada Leste (Ponte do Silêncio).
+- Tela da rival Mint com arte em destaque e seletor de deck único.
